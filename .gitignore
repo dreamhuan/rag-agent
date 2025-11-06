@@ -1,3 +1,4 @@
 node_modules
 .env
 faiss_index
+chroma_data

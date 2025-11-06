@@ -356,6 +356,44 @@ chownr@^1.1.1:
   resolved "https://registry.yarnpkg.com/chownr/-/chownr-1.1.4.tgz#6fc9d7b42d32a583596337666e7d08084da2cc6b"
   integrity sha512-jJ0bqzaylmJtVnNgzTeSOs8DPavpbYgEr/b0YL8/2GO3xJEhInFmhKMUnEJQjZumK7KXGFhUy89PrsJWlakBVg==
 
+chromadb-js-bindings-darwin-arm64@^1.1.0:
+  version "1.1.0"
+  resolved "https://registry.yarnpkg.com/chromadb-js-bindings-darwin-arm64/-/chromadb-js-bindings-darwin-arm64-1.1.0.tgz#65575d0551cd4c8df2945c35b41816ab694077a6"
+  integrity sha512-0N2MpTdip9czfeUo3rXe17gowRiIhfv1EDNt+ycVPQe3Jna9cCqOU6PZDVIj/doNNE0ZS+jRF54tOZut/5Zwqw==
+
+chromadb-js-bindings-darwin-x64@^1.1.0:
+  version "1.1.0"
+  resolved "https://registry.yarnpkg.com/chromadb-js-bindings-darwin-x64/-/chromadb-js-bindings-darwin-x64-1.1.0.tgz#8a43430ccb4edde848ef8ba4ed9697cde377286d"
+  integrity sha512-CLyGULSb1rzJvibL6Gm9esq+PtROlxIrGFi78C7xQDeJ9pOghCyFIY+RIK1yrLdFaujXk+T7wjbyn+cJLZ/vpw==
+
+chromadb-js-bindings-linux-arm64-gnu@^1.1.0:
+  version "1.1.0"
+  resolved "https://registry.yarnpkg.com/chromadb-js-bindings-linux-arm64-gnu/-/chromadb-js-bindings-linux-arm64-gnu-1.1.0.tgz#dd30655dae03342ff69e4223772b628fcf4d664f"
+  integrity sha512-gUDYrWukiQY2ETsvwlzpVUI3d9mdte2qLxYqb7aBj8RKeGfsfzNnecGwx8lkmUGIlld8eWeHVrhmeAOXVfNaGw==
+
+chromadb-js-bindings-linux-x64-gnu@^1.1.0:
+  version "1.1.0"
+  resolved "https://registry.yarnpkg.com/chromadb-js-bindings-linux-x64-gnu/-/chromadb-js-bindings-linux-x64-gnu-1.1.0.tgz#e6a5fdc36a86f090f1e37bbaccdc8d7469f7e700"
+  integrity sha512-4WK1TgxElFjdXBtOkMgnnaB9PVcXEEVtRY3kAOSR8sZ/ZQ2gRbqc/rM2i8pc8h/jQG8oo5nMqhipEzu3UGqKaA==
+
+chromadb-js-bindings-win32-x64-msvc@^1.1.0:
+  version "1.1.0"
+  resolved "https://registry.yarnpkg.com/chromadb-js-bindings-win32-x64-msvc/-/chromadb-js-bindings-win32-x64-msvc-1.1.0.tgz#707b0c6031fd5dc00faa6aa06565157932af009b"
+  integrity sha512-yfvGagYzqUa/MSG6HoXhfa+Crznhzt0L/N6QROdPXrHxQ0kG/+4/l4rh3VvZ7zThzvpDg5ncnFesf5ryIC33ow==
+
+chromadb@^3.1.1:
+  version "3.1.1"
+  resolved "https://registry.yarnpkg.com/chromadb/-/chromadb-3.1.1.tgz#258ac1e4b4f07bd2b1f4180885155e693f713f55"
+  integrity sha512-nFRJjoa5O5FdSwaR3bvg/9DhD15E/fNLFgZGV8WGCZx3AEPJeF5olQy2IDpK1H9Q7N3iYFJjeoymU55rSsGOsA==
+  dependencies:
+    semver "^7.7.1"
+  optionalDependencies:
+    chromadb-js-bindings-darwin-arm64 "^1.1.0"
+    chromadb-js-bindings-darwin-x64 "^1.1.0"
+    chromadb-js-bindings-linux-arm64-gnu "^1.1.0"
+    chromadb-js-bindings-linux-x64-gnu "^1.1.0"
+    chromadb-js-bindings-win32-x64-msvc "^1.1.0"
+
 color-convert@^2.0.1:
   version "2.0.1"
   resolved "https://registry.yarnpkg.com/color-convert/-/color-convert-2.0.1.tgz#72d3a68d598c9bdb3af2ad1e84f21d896abd4de3"
@@ -834,7 +872,7 @@ safe-buffer@^5.0.1, safe-buffer@~5.2.0:
   resolved "https://registry.yarnpkg.com/safer-buffer/-/safer-buffer-2.1.2.tgz#44fa161b0187b9549dd84bb91802f9bd8385cd6a"
   integrity sha512-YZo3K82SD7Riyi0E1EQPojLz7kpepnSQI9IyPbHHg1XXXevb5dJI7tpyN2ADxGcQbHG7vcyRHk0cbwqcQriUtg==
 
-semver@^7.3.5, semver@^7.6.3:
+semver@^7.3.5, semver@^7.6.3, semver@^7.7.1:
   version "7.7.3"
   resolved "https://registry.yarnpkg.com/semver/-/semver-7.7.3.tgz#4b5f4143d007633a8dc671cd0a6ef9147b8bb946"
   integrity sha512-SdsKMrI9TdgjdweUSR9MweHA4EJ8YxHn8DFaDisvhVlUOe4BF1tLD7GAj0lIqWVl+dPb/rExr0Btby5loQm20Q==
